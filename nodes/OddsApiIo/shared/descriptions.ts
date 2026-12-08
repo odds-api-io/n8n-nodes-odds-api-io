@@ -41,7 +41,7 @@ export function bookmakersField(show: Show, description?: string): INodeProperti
 		type: 'string',
 		default: '',
 		required: true,
-		placeholder: 'e.g. Bet365,DraftKings',
+		placeholder: 'e.g. Bet365,FanDuel',
 		description:
 			description ??
 			'Comma-separated bookmaker names (max 30), as returned by the Bookmaker > Get Many operation',
