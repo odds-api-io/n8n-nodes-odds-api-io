@@ -41,7 +41,7 @@ export const bookmakerDescription: INodeProperties[] = [
 		type: 'string',
 		default: '',
 		required: true,
-		placeholder: 'e.g. Bet365,DraftKings',
+		placeholder: 'e.g. Bet365,FanDuel',
 		description:
 			'Comma-separated bookmaker names to add. The number of bookmakers you can select depends on your plan.',
 		displayOptions: { show: showSelect },
