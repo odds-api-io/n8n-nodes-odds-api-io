@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Docs: updated the bookmaker names used in field placeholders.
+
 ## 0.1.1
 
 - Publish via npm trusted publishing.
