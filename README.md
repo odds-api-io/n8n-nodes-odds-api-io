@@ -85,3 +85,5 @@ The node can also be used as a tool by n8n AI Agent nodes.
 ## Version history
 
 - 0.1.0: first release with 23 operations across 11 resources.
+
+Odds-API.io is an independent data service, not affiliated with, endorsed or sponsored by any bookmaker. Bookmaker names identify the source of the prices and belong to their owners.
