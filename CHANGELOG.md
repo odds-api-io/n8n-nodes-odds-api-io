@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Docs: bookmaker trademark notice.
+
 ## 0.1.2
 
 - Docs: updated the bookmaker names used in field placeholders.
